@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Camp tent body -->
+  <path d="M60 18 L98 92 H22 Z" fill="url(#tentGrad)" stroke="#1a1a2e" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Tent opening -->
+  <path d="M48 92 L60 58 L72 92" fill="#1a1a2e" opacity=".15"/>
+  <!-- Tent flag pole -->
+  <line x1="60" y1="10" x2="60" y2="20" stroke="#FF6B6B" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Flag -->
+  <path d="M60 10 L74 16 L60 22 Z" fill="#FF6B6B"/>
+  <!-- Lightbulb glow circle (behind the bulb) -->
+  <circle cx="60" cy="42" r="20" fill="url(#glowGrad)" opacity=".35"/>
+  <!-- Lightbulb shape -->
+  <path d="M52 48 C48 42 48 34 54 30 C57 28 63 28 66 30 C72 34 72 42 68 48 C67 50 66 52 66 54 H54 C54 52 53 50 52 48Z" fill="#FFD93D" stroke="#1a1a2e" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Bulb base -->
+  <rect x="54" y="54" width="12" height="5" rx="1.5" fill="#FECA57" stroke="#1a1a2e" stroke-width="1.5"/>
+  <rect x="55" y="59" width="10" height="3" rx="1.5" fill="#FFD93D" stroke="#1a1a2e" stroke-width="1.5"/>
+  <!-- Filament rays -->
+  <line x1="60" y1="22" x2="60" y2="26" stroke="#FF8E53" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="50" y1="26" x2="52" y2="29" stroke="#FF8E53" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="70" y1="26" x2="68" y2="29" stroke="#FF8E53" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Stars around the tent -->
+  <circle cx="28" cy="32" r="2.5" fill="#FFD93D"/>
+  <circle cx="92" cy="28" r="2" fill="#FF9FF3"/>
+  <circle cx="18" cy="56" r="1.8" fill="#6EC6FF"/>
+  <circle cx="102" cy="52" r="2.2" fill="#4ECDC4"/>
+  <circle cx="38" cy="18" r="1.5" fill="#A78BFA"/>
+  <circle cx="82" cy="16" r="1.8" fill="#FFD93D"/>
+  <!-- Ground line -->
+  <path d="M14 92 C30 88 50 96 60 92 C70 88 90 96 106 92" stroke="#26DE81" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <!-- Grass tufts -->
+  <path d="M26 92 L28 85 L30 92" stroke="#26DE81" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M86 92 L88 86 L90 92" stroke="#26DE81" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- Gradient definitions -->
+  <defs>
+    <linearGradient id="tentGrad" x1="22" y1="92" x2="98" y2="18">
+      <stop offset="0%" stop-color="#FF6B6B"/>
+      <stop offset="50%" stop-color="#FF8E53"/>
+      <stop offset="100%" stop-color="#FECA57"/>
+    </linearGradient>
+    <radialGradient id="glowGrad" cx="60" cy="42" r="20">
+      <stop offset="0%" stop-color="#FFD93D"/>
+      <stop offset="100%" stop-color="#FFD93D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

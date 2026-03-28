@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartCamp — Summer Camp 2026</title>
+
+    <!-- PWA -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#FF6B6B">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="SmartCamp">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+    <meta name="description" content="SmartCamp — A 20-day summer programme for kids aged 5–12 with games, creative tools, and the English Speech Lab.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== CURSOR TRAIL ===== -->
+<div class="cursor-trail" id="cursorTrail"></div>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="navbar">
+    <div class="container nav-container">
+        <a href="#" class="logo">
+            <div class="logo-bounce">
+                <img src="logo.svg" alt="SmartCamp" class="logo-img">
+            </div>
+            SmartCamp
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about">About</a></li>
+            <li><a href="/programmes">Programmes</a></li>
+            <li><a href="#activities">Activities</a></li>
+            <li><a href="#schedule">Schedule</a></li>
+            <li><a href="#play">Play</a></li>
+            <li><a href="#speechlab">Speech Lab</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#enroll" class="btn btn-nav">Enroll Now</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero">
+    <canvas id="heroParticles"></canvas>
+    <div class="hero-shapes">
+        <div class="shape shape-circle"></div>
+        <div class="shape shape-triangle"></div>
+        <div class="shape shape-squiggle"></div>
+        <div class="shape shape-star"></div>
+        <div class="shape shape-donut"></div>
+    </div>
+    <div class="container hero-content">
+        <div class="hero-badge">
+            <span class="badge-dot"></span>
+            Summer 2026 — Registrations Open!
+        </div>
+        <h1 class="hero-title">
+            <span class="title-line">Where</span>
+            <span class="title-line"><span class="text-magic" data-text="Curiosity">Curiosity</span></span>
+            <span class="title-line">Meets</span>
+            <span class="title-line"><span class="text-magic rainbow" data-text="Creativity">Creativity</span></span>
+        </h1>
+        <p class="hero-sub">A <strong>20-day</strong> summer programme packed with stories, science, art, games &amp; life skills — designed for ages <strong>5 to 12</strong>.</p>
+        <div class="hero-ctas">
+            <a href="#enroll" class="btn btn-primary btn-glow">
+                <span class="btn-icon">&#128640;</span> Join the Fun!
+            </a>
+            <a href="#activities" class="btn btn-glass">
+                <span class="btn-icon">&#9660;</span> See What's Inside
+            </a>
+        </div>
+        <div class="hero-stats">
+            <div class="stat-card" data-tilt>
+                <span class="stat-num" data-count="20">0</span>
+                <span class="stat-label">Days of Magic</span>
+            </div>
+            <div class="stat-card" data-tilt>
+                <span class="stat-num" data-count="4">0</span>
+                <span class="stat-label">Core Subjects</span>
+            </div>
+            <div class="stat-card" data-tilt>
+                <span class="stat-num">5–12</span>
+                <span class="stat-label">Age Group</span>
+            </div>
+            <div class="stat-card" data-tilt>
+                <span class="stat-num" data-count="2">0</span>
+                <span class="stat-label">Flexible Batches</span>
+            </div>
+        </div>
+    </div>
+    <div class="scroll-indicator">
+        <div class="mouse">
+            <div class="wheel"></div>
+        </div>
+        <span>Scroll to explore</span>
+    </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="section" id="about">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-tag">Why us?</span>
+            <h2 class="section-title">Why SmartCamp?</h2>
+            <p class="section-desc">Four reasons parents love us</p>
+        </div>
+        <div class="about-grid">
+            <div class="about-card reveal" data-tilt>
+                <div class="about-card-glow"></div>
+                <div class="about-icon">&#127917;</div>
+                <h3>Learn Through Play</h3>
+                <p>Every session is built around games, storytelling and hands-on activities — no boring lectures.</p>
+                <div class="card-shine"></div>
+            </div>
+            <div class="about-card reveal" data-tilt>
+                <div class="about-card-glow"></div>
+                <div class="about-icon">&#129504;</div>
+                <h3>Build Real Skills</h3>
+                <p>Public speaking, critical thinking, creativity and teamwork — skills that last a lifetime.</p>
+                <div class="card-shine"></div>
+            </div>
+            <div class="about-card reveal" data-tilt>
+                <div class="about-card-glow"></div>
+                <div class="about-icon">&#128106;</div>
+                <h3>Parent-Friendly</h3>
+                <p>Weekly briefings, one-hour focused sessions, and flexible batches that fit your schedule.</p>
+                <div class="card-shine"></div>
+            </div>
+            <div class="about-card reveal" data-tilt>
+                <div class="about-card-glow"></div>
+                <div class="about-icon">&#127942;</div>
+                <h3>Celebrate Every Child</h3>
+                <p>Personalised certificates, badges and portfolios so every child feels like a champion.</p>
+                <div class="card-shine"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== ACTIVITIES ===== -->
+<section class="section section-alt" id="activities">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-tag">Explore</span>
+            <h2 class="section-title">What We Do</h2>
+            <p class="section-desc">Six exciting tracks, one unforgettable summer</p>
+        </div>
+        <div class="activity-carousel">
+            <div class="activity-track" id="activityTrack">
+                <div class="act-card" style="--c:#FF6B6B" data-tilt>
+                    <div class="act-bg"></div>
+                    <span class="act-emoji">&#128214;</span>
+                    <h3>English &amp; Stories</h3>
+                    <p>Character creation, poetry slams, readers' theatre and vocabulary games.</p>
+                    <div class="act-tag">Week 1–4</div>
+                </div>
+                <div class="act-card" style="--c:#A78BFA" data-tilt>
+                    <div class="act-bg"></div>
+                    <span class="act-emoji">&#129518;</span>
+                    <h3>Maths &amp; Logic</h3>
+                    <p>Brain teasers, real-world budgeting, puzzles and unplugged coding.</p>
+                    <div class="act-tag">Week 1–4</div>
+                </div>
+                <div class="act-card" style="--c:#26DE81" data-tilt>
+                    <div class="act-bg"></div>
+                    <span class="act-emoji">&#128300;</span>
+                    <h3>Science</h3>
+                    <p>Kitchen volcanoes, ecosystem builders, animal deep-dives and quiz bowls.</p>
+                    <div class="act-tag">Week 1–4</div>
+                </div>
+                <div class="act-card" style="--c:#FF9FF3" data-tilt>
+                    <div class="act-bg"></div>
+                    <span class="act-emoji">&#127912;</span>
+                    <h3>Art &amp; Creativity</h3>
+                    <p>Comic strips, dream inventions, origami and music &amp; movement.</p>
+                    <div class="act-tag">Week 1–4</div>
+                </div>
+                <div class="act-card" style="--c:#FECA57" data-tilt>
+                    <div class="act-bg"></div>
+                    <span class="act-emoji">&#127793;</span>
+                    <h3>Life Skills</h3>
+                    <p>Cooking basics, debate club, public speaking and show-and-tell.</p>
+                    <div class="act-tag">Week 1–4</div>
+                </div>
+                <div class="act-card" style="--c:#6EC6FF" data-tilt>
+                    <div class="act-bg"></div>
+                    <span class="act-emoji">&#127881;</span>
+                    <h3>Mega Fun Days</h3>
+                    <p>Talent shows, escape rooms, poetry cafes and the grand finale!</p>
+                    <div class="act-tag">Special Events</div>
+                </div>
+            </div>
+            <div class="carousel-controls">
+                <button class="carousel-btn" id="carouselPrev" aria-label="Previous">&#8592;</button>
+                <div class="carousel-dots" id="carouselDots"></div>
+                <button class="carousel-btn" id="carouselNext" aria-label="Next">&#8594;</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== SCHEDULE ===== -->
+<section class="section" id="schedule">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-tag">Plan</span>
+            <h2 class="section-title">The Journey</h2>
+            <p class="section-desc">Four weeks of magic, one session at a time</p>
+        </div>
+        <div class="batch-switcher">
+            <button class="batch-btn active" data-batch="weekday">
+                <span class="batch-icon">&#128218;</span>
+                <span>Weekday Batch</span>
+                <small>Mon–Fri &bull; 1 hr/day</small>
+            </button>
+            <button class="batch-btn" data-batch="weekend">
+                <span class="batch-icon">&#127752;</span>
+                <span>Weekend Batch</span>
+                <small>Sat–Sun &bull; 2 hrs/day</small>
+            </button>
+        </div>
+        <div class="timeline">
+            <div class="timeline-line"></div>
+            <div class="timeline-item reveal" style="--wc:#FF6B6B">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="timeline-week">Week 1</div>
+                    <h3>Explore &amp; Discover</h3>
+                    <div class="timeline-pills">
+                        <span style="--pc:#FF6B6B">Story Characters</span>
+                        <span style="--pc:#A78BFA">Number Magic</span>
+                        <span style="--pc:#26DE81">Kitchen Volcano</span>
+                        <span style="--pc:#FF9FF3">Draw What You Hear</span>
+                        <span style="--pc:#FECA57">Show &amp; Tell</span>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item reveal" style="--wc:#A78BFA">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="timeline-week">Week 2</div>
+                    <h3>Create &amp; Communicate</h3>
+                    <div class="timeline-pills">
+                        <span style="--pc:#FF6B6B">Vocabulary Pictionary</span>
+                        <span style="--pc:#A78BFA">Real-World Maths</span>
+                        <span style="--pc:#26DE81">Animal Deep Dive</span>
+                        <span style="--pc:#FF9FF3">Comic Strip</span>
+                        <span style="--pc:#FECA57">Cooking Challenge</span>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item reveal" style="--wc:#26DE81">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="timeline-week">Week 3</div>
+                    <h3>Think &amp; Perform</h3>
+                    <div class="timeline-pills">
+                        <span style="--pc:#FF6B6B">Grammar Relay</span>
+                        <span style="--pc:#A78BFA">Maths Olympics</span>
+                        <span style="--pc:#26DE81">Ecosystem Builder</span>
+                        <span style="--pc:#FF9FF3">Music &amp; Movement</span>
+                        <span style="--pc:#FECA57">Debate Club</span>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item reveal" style="--wc:#FECA57">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="timeline-week">Week 4</div>
+                    <h3>Present &amp; Celebrate</h3>
+                    <div class="timeline-pills">
+                        <span style="--pc:#FF6B6B">Poetry Caf&eacute;</span>
+                        <span style="--pc:#A78BFA">Unplugged Coding</span>
+                        <span style="--pc:#26DE81">Science Quiz</span>
+                        <span style="--pc:#FF9FF3">Dream Invention</span>
+                        <span style="--pc:#FECA57">Grand Finale &#127881;</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== PLAY / GAMES ===== -->
+<section class="section section-dark" id="play">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-tag tag-light">Try it!</span>
+            <h2 class="section-title light">Try a Mini Game!</h2>
+            <p class="section-desc light">A taste of the fun that awaits your child</p>
+        </div>
+        <div class="games-showcase">
+            <div class="game-tile" onclick="openGame('memory')">
+                <div class="game-tile-bg" style="--gc:linear-gradient(135deg,#FFD93D,#FF6B6B)"></div>
+                <div class="game-tile-inner">
+                    <span class="game-big-emoji">&#129504;</span>
+                    <h3>Memory Match</h3>
+                    <p>Flip cards and find matching pairs</p>
+                    <span class="game-play-btn">&#9654; Play</span>
+                </div>
+            </div>
+            <div class="game-tile" onclick="openGame('quiz')">
+                <div class="game-tile-bg" style="--gc:linear-gradient(135deg,#A78BFA,#FF9FF3)"></div>
+                <div class="game-tile-inner">
+                    <span class="game-big-emoji">&#10068;</span>
+                    <h3>Quick Quiz</h3>
+                    <p>5 questions to test your brain</p>
+                    <span class="game-play-btn">&#9654; Play</span>
+                </div>
+            </div>
+            <div class="game-tile" onclick="openGame('doodle')">
+                <div class="game-tile-bg" style="--gc:linear-gradient(135deg,#4ECDC4,#6EC6FF)"></div>
+                <div class="game-tile-inner">
+                    <span class="game-big-emoji">&#127912;</span>
+                    <h3>Doodle Challenge</h3>
+                    <p>Draw something wild and fun</p>
+                    <span class="game-play-btn">&#9654; Play</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Game Modals -->
+<div class="modal" id="modal-memory">
+    <div class="modal-content">
+        <button class="modal-close" onclick="closeGame('memory')">&times;</button>
+        <h3>&#129504; Memory Match</h3>
+        <p class="modal-sub">Find all 8 matching pairs!</p>
+        <div class="memory-grid" id="memoryGrid"></div>
+        <p class="game-msg" id="memoryMsg"></p>
+        <button class="btn btn-small btn-restart" onclick="initMemory()">Restart</button>
+    </div>
+</div>
+
+<div class="modal" id="modal-quiz">
+    <div class="modal-content modal-wide">
+        <button class="modal-close" onclick="closeGame('quiz')">&times;</button>
+        <h3>&#10068; Quick Quiz</h3>
+        <div class="quiz-progress"><div class="quiz-progress-bar" id="quizBar"></div></div>
+        <div id="quizContainer"></div>
+        <p class="game-msg" id="quizMsg"></p>
+    </div>
+</div>
+
+<div class="modal" id="modal-doodle">
+    <div class="modal-content">
+        <button class="modal-close" onclick="closeGame('doodle')">&times;</button>
+        <h3>&#127912; Doodle Challenge</h3>
+        <p class="doodle-prompt" id="doodlePrompt"></p>
+        <canvas id="doodleCanvas" width="400" height="300"></canvas>
+        <div class="doodle-tools">
+            <div class="color-picker" id="colorPicker"></div>
+            <div class="brush-sizes">
+                <button class="brush-size active" data-size="3"><span style="width:6px;height:6px"></span></button>
+                <button class="brush-size" data-size="8"><span style="width:12px;height:12px"></span></button>
+                <button class="brush-size" data-size="16"><span style="width:20px;height:20px"></span></button>
+            </div>
+            <button class="btn btn-small" onclick="clearCanvas()">Clear</button>
+            <button class="btn btn-small btn-outline" onclick="newPrompt()">New Prompt</button>
+        </div>
+    </div>
+</div>
+
+<!-- ===== ENGLISH SPEECH ANALYZER ===== -->
+<section class="section section-dark" id="speechlab">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-tag tag-light">Speak!</span>
+            <h2 class="section-title light">English Speech Lab</h2>
+            <p class="section-desc light">Record your answer and see how well you speak!</p>
+        </div>
+
+        <!-- Step 1: Select Age -->
+        <div class="sl-step" id="slStep1">
+            <h3 class="sl-heading">First, how old are you?</h3>
+            <div class="sl-age-grid" id="slAgeGrid">
+                <button class="sl-age-btn" onclick="slSelectAge(5)">5</button>
+                <button class="sl-age-btn" onclick="slSelectAge(6)">6</button>
+                <button class="sl-age-btn" onclick="slSelectAge(7)">7</button>
+                <button class="sl-age-btn" onclick="slSelectAge(8)">8</button>
+                <button class="sl-age-btn" onclick="slSelectAge(9)">9</button>
+                <button class="sl-age-btn" onclick="slSelectAge(10)">10</button>
+                <button class="sl-age-btn" onclick="slSelectAge(11)">11</button>
+                <button class="sl-age-btn" onclick="slSelectAge(12)">12</button>
+            </div>
+        </div>
+
+        <!-- Step 2: Prompt + Record -->
+        <div class="sl-step" id="slStep2" style="display:none">
+            <div class="sl-prompt-card">
+                <div class="sl-age-tag" id="slAgeTag">Age 8</div>
+                <div class="sl-prompt-label">Your question:</div>
+                <div class="sl-prompt-text" id="slPromptText"></div>
+                <button class="btn btn-small btn-outline" onclick="slNewPrompt()">🔄 Different Question</button>
+            </div>
+            <div class="sl-recorder">
+                <div class="sl-mic-ring" id="slMicRing">
+                    <button class="sl-mic-btn" id="slMicBtn" onclick="slToggleRecord()">
+                        <span id="slMicIcon">🎙️</span>
+                    </button>
+                </div>
+                <div class="sl-rec-status" id="slRecStatus">Tap the mic to start recording</div>
+                <div class="sl-timer" id="slRecTimer" style="display:none">
+                    <span class="sl-rec-dot"></span> <span id="slRecTime">0:00</span>
+                </div>
+                <div class="sl-transcript-box" id="slTranscriptBox" style="display:none">
+                    <div class="sl-transcript-label">What we heard:</div>
+                    <div class="sl-transcript" id="slTranscript"></div>
+                </div>
+            </div>
+            <button class="btn btn-primary sl-analyze-btn" id="slAnalyzeBtn" onclick="slAnalyze()" style="display:none">
+                ✨ Analyze My English
+            </button>
+        </div>
+
+        <!-- Step 3: Results -->
+        <div class="sl-step" id="slStep3" style="display:none">
+            <div class="sl-results">
+                <div class="sl-result-header">
+                    <div class="sl-rank-badge" id="slRankBadge">⭐</div>
+                    <h3 id="slRankTitle">Great Speaker!</h3>
+                    <p id="slRankDesc"></p>
+                </div>
+                <div class="sl-scores-grid">
+                    <div class="sl-score-card">
+                        <div class="sl-score-ring" id="slRingVocab">
+                            <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" class="sl-ring-bg"/><circle cx="50" cy="50" r="45" class="sl-ring-fill" id="slFillVocab"/></svg>
+                            <span class="sl-score-val" id="slValVocab">0</span>
+                        </div>
+                        <div class="sl-score-label">Vocabulary</div>
+                        <div class="sl-score-tip" id="slTipVocab"></div>
+                    </div>
+                    <div class="sl-score-card">
+                        <div class="sl-score-ring" id="slRingFluency">
+                            <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" class="sl-ring-bg"/><circle cx="50" cy="50" r="45" class="sl-ring-fill" id="slFillFluency"/></svg>
+                            <span class="sl-score-val" id="slValFluency">0</span>
+                        </div>
+                        <div class="sl-score-label">Fluency</div>
+                        <div class="sl-score-tip" id="slTipFluency"></div>
+                    </div>
+                    <div class="sl-score-card">
+                        <div class="sl-score-ring" id="slRingSentence">
+                            <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" class="sl-ring-bg"/><circle cx="50" cy="50" r="45" class="sl-ring-fill" id="slFillSentence"/></svg>
+                            <span class="sl-score-val" id="slValSentence">0</span>
+                        </div>
+                        <div class="sl-score-label">Sentences</div>
+                        <div class="sl-score-tip" id="slTipSentence"></div>
+                    </div>
+                    <div class="sl-score-card">
+                        <div class="sl-score-ring" id="slRingConfidence">
+                            <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" class="sl-ring-bg"/><circle cx="50" cy="50" r="45" class="sl-ring-fill" id="slFillConfidence"/></svg>
+                            <span class="sl-score-val" id="slValConfidence">0</span>
+                        </div>
+                        <div class="sl-score-label">Confidence</div>
+                        <div class="sl-score-tip" id="slTipConfidence"></div>
+                    </div>
+                </div>
+                <div class="sl-overall">
+                    <div class="sl-overall-bar-wrap">
+                        <div class="sl-overall-bar" id="slOverallBar"></div>
+                    </div>
+                    <div class="sl-overall-label">Overall: <b id="slOverallScore">0</b>/100 for age <b id="slOverallAge">8</b></div>
+                </div>
+                <div class="sl-feedback" id="slFeedback"></div>
+                <button class="btn btn-primary" onclick="slReset()">🎙️ Try Again</button>
+            </div>
+        </div>
+
+        <!-- Browser support warning -->
+        <div class="sl-warning" id="slWarning" style="display:none">
+            ⚠️ Your browser doesn't support speech recognition. Please try Chrome or Edge.
+        </div>
+    </div>
+</section>
+
+<!-- ===== GAME ZONE ===== -->
+<section class="section section-alt" id="gamezone">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-tag">Play More!</span>
+            <h2 class="section-title">Game Zone</h2>
+            <p class="section-desc">Challenge yourself with more brain-boosting games!</p>
+        </div>
+        <div class="gz-grid">
+            <!-- Word Scramble -->
+            <div class="gz-card reveal" style="--gc:#FF6B6B">
+                <div class="gz-icon">🔤</div>
+                <h3>Word Scramble</h3>
+                <p>Unscramble camp-themed words before time runs out!</p>
+                <div class="gz-game" id="wordScrambleGame" style="display:none">
+                    <div class="ws-timer">⏱ <span id="wsTimer">30</span>s</div>
+                    <div class="ws-score">Score: <span id="wsScore">0</span>/10</div>
+                    <div class="ws-scrambled" id="wsScrambled"></div>
+                    <div class="ws-hint" id="wsHint"></div>
+                    <div class="ws-letters" id="wsLetters"></div>
+                    <div class="ws-answer" id="wsAnswer"></div>
+                    <div class="ws-btns">
+                        <button class="btn btn-small" onclick="wsCheckAnswer()">Check ✓</button>
+                        <button class="btn btn-small btn-outline" onclick="wsClearAnswer()">Clear</button>
+                    </div>
+                    <div class="ws-msg" id="wsMsg"></div>
+                </div>
+                <button class="btn btn-small gz-play" onclick="startWordScramble()">▶ Play</button>
+            </div>
+
+            <!-- Emoji Puzzle -->
+            <div class="gz-card reveal" style="--gc:#A78BFA">
+                <div class="gz-icon">🧩</div>
+                <h3>Emoji Puzzle</h3>
+                <p>Guess the word from emoji clues!</p>
+                <div class="gz-game" id="emojiPuzzleGame" style="display:none">
+                    <div class="ep-score">Score: <span id="epScore">0</span>/8</div>
+                    <div class="ep-emojis" id="epEmojis"></div>
+                    <div class="ep-options" id="epOptions"></div>
+                    <div class="ep-msg" id="epMsg"></div>
+                </div>
+                <button class="btn btn-small gz-play" onclick="startEmojiPuzzle()">▶ Play</button>
+            </div>
+
+            <!-- Maths Bubble Pop -->
+            <div class="gz-card reveal" style="--gc:#26DE81">
+                <div class="gz-icon">🫧</div>
+                <h3>Maths Bubble Pop</h3>
+                <p>Pop the bubble with the right answer!</p>
+                <div class="gz-game" id="mathBubbleGame" style="display:none">
+                    <div class="mb-score">Score: <span id="mbScore">0</span>/10</div>
+                    <div class="mb-question" id="mbQuestion"></div>
+                    <div class="mb-arena" id="mbArena"></div>
+                    <div class="mb-msg" id="mbMsg"></div>
+                </div>
+                <button class="btn btn-small gz-play" onclick="startMathBubble()">▶ Play</button>
+            </div>
+
+            <!-- Drag & Drop Sorting -->
+            <div class="gz-card reveal" style="--gc:#FECA57">
+                <div class="gz-icon">📦</div>
+                <h3>Sort It Out!</h3>
+                <p>Drag items into the right categories!</p>
+                <div class="gz-game" id="sortGame" style="display:none">
+                    <div class="sort-round">Round: <span id="sortRound">1</span>/3</div>
+                    <div class="sort-score">Score: <span id="sortScore">0</span></div>
+                    <div class="sort-items" id="sortItems"></div>
+                    <div class="sort-bins">
+                        <div class="sort-bin" id="sortBinA" data-bin="A">
+                            <div class="sort-bin-label" id="sortLabelA"></div>
+                            <div class="sort-bin-drop" id="sortDropA"></div>
+                        </div>
+                        <div class="sort-bin" id="sortBinB" data-bin="B">
+                            <div class="sort-bin-label" id="sortLabelB"></div>
+                            <div class="sort-bin-drop" id="sortDropB"></div>
+                        </div>
+                    </div>
+                    <div class="sort-msg" id="sortMsg"></div>
+                </div>
+                <button class="btn btn-small gz-play" onclick="startSortGame()">▶ Play</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CREATIVE CORNER ===== -->
+<section class="section" id="creative">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-tag" style="background:linear-gradient(135deg,#A78BFA,#FF9FF3)">Create!</span>
+            <h2 class="section-title">Creative Corner</h2>
+            <p class="section-desc">Unleash your imagination with these fun tools!</p>
+        </div>
+        <div class="cc-tabs">
+            <button class="cc-tab active" onclick="showCreativeTool('sticker')">🖼️ Sticker Scene</button>
+            <button class="cc-tab" onclick="showCreativeTool('avatar')">😊 Avatar Builder</button>
+            <button class="cc-tab" onclick="showCreativeTool('story')">📖 Story Spinner</button>
+        </div>
+
+        <!-- Sticker Scene Builder -->
+        <div class="cc-panel" id="cc-sticker">
+            <div class="sticker-builder">
+                <div class="sticker-palette" id="stickerPalette"></div>
+                <div class="sticker-canvas-wrap">
+                    <canvas id="stickerCanvas" width="600" height="400"></canvas>
+                    <div class="sticker-actions">
+                        <button class="btn btn-small" onclick="clearStickerCanvas()">🗑️ Clear</button>
+                        <button class="btn btn-small" onclick="saveStickerScene()">💾 Save PNG</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Avatar Builder -->
+        <div class="cc-panel" id="cc-avatar" style="display:none">
+            <div class="avatar-builder">
+                <div class="avatar-preview" id="avatarPreview">
+                    <div class="avatar-display" id="avatarDisplay"></div>
+                </div>
+                <div class="avatar-controls">
+                    <div class="avatar-step" id="avatarStep">
+                        <h4 id="avatarStepTitle">Pick a Face</h4>
+                        <div class="avatar-options" id="avatarOptions"></div>
+                        <div class="avatar-nav">
+                            <button class="btn btn-small btn-outline" id="avatarPrev" onclick="avatarPrevStep()" style="display:none">← Back</button>
+                            <button class="btn btn-small" id="avatarNext" onclick="avatarNextStep()">Next →</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Story Spinner -->
+        <div class="cc-panel" id="cc-story" style="display:none">
+            <div class="story-spinner">
+                <div class="story-wheels">
+                    <div class="story-wheel">
+                        <div class="story-wheel-label">Character</div>
+                        <div class="story-wheel-display" id="storyChar">?</div>
+                    </div>
+                    <div class="story-plus">+</div>
+                    <div class="story-wheel">
+                        <div class="story-wheel-label">Place</div>
+                        <div class="story-wheel-display" id="storyPlace">?</div>
+                    </div>
+                    <div class="story-plus">+</div>
+                    <div class="story-wheel">
+                        <div class="story-wheel-label">Problem</div>
+                        <div class="story-wheel-display" id="storyProblem">?</div>
+                    </div>
+                </div>
+                <div class="story-result" id="storyResult"></div>
+                <button class="btn btn-primary" onclick="spinStory()" id="spinBtn">🎰 Spin the Story!</button>
+                <textarea class="story-textarea" id="storyTextarea" placeholder="Write your story here..." style="display:none"></textarea>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== SPARKY MASCOT ===== -->
+<div class="sparky-mascot" id="sparkyMascot">
+    <div class="sparky-body" id="sparkyBody">⭐</div>
+    <div class="sparky-speech" id="sparkySpeech"></div>
+</div>
+
+<!-- Sound Toggle -->
+<button class="sound-toggle" id="soundToggle" title="Toggle sounds">🔇</button>
+
+<!-- ===== BADGES ===== -->
+<section class="section section-alt" id="badges">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-tag">Earn</span>
+            <h2 class="section-title">Badges &amp; Rewards</h2>
+            <p class="section-desc">Collect them all throughout the programme</p>
+        </div>
+        <div class="badge-track-wrapper">
+            <div class="badge-connector"></div>
+            <div class="badge-track">
+                <div class="badge-node reveal">
+                    <div class="badge-orb">&#127775;</div>
+                    <span>Explorer</span>
+                </div>
+                <div class="badge-node reveal">
+                    <div class="badge-orb">&#127912;</div>
+                    <span>Artist</span>
+                </div>
+                <div class="badge-node reveal">
+                    <div class="badge-orb">&#128300;</div>
+                    <span>Scientist</span>
+                </div>
+                <div class="badge-node reveal">
+                    <div class="badge-orb">&#127942;</div>
+                    <span>Champion</span>
+                </div>
+                <div class="badge-node reveal">
+                    <div class="badge-orb orb-gold">&#11088;</div>
+                    <span>Superstar</span>
+                </div>
+            </div>
+        </div>
+        <div class="rewards-row">
+            <div class="reward-card reveal" data-tilt>
+                <span class="reward-icon">&#128220;</span>
+                <h4>Digital Certificate</h4>
+                <p>Personalised completion certificate for every child.</p>
+            </div>
+            <div class="reward-card reveal" data-tilt>
+                <span class="reward-icon">&#128218;</span>
+                <h4>Class Comic Book</h4>
+                <p>A collaborative comic created by the whole batch.</p>
+            </div>
+            <div class="reward-card reveal" data-tilt>
+                <span class="reward-icon">&#128444;</span>
+                <h4>Art Portfolio</h4>
+                <p>A curated collection of your child's best artwork.</p>
+            </div>
+            <div class="reward-card reveal" data-tilt>
+                <span class="reward-icon">&#128211;</span>
+                <h4>Vocabulary Journal</h4>
+                <p>A personal word bank built through the programme.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="section" id="reviews">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-tag">Love</span>
+            <h2 class="section-title">What Parents Say</h2>
+            <p class="section-desc">Real stories from real families</p>
+        </div>
+        <div class="testimonial-slider" id="testimonialSlider">
+            <div class="testimonial-slide active">
+                <div class="testi-card">
+                    <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <blockquote>My daughter couldn't stop talking about each session. The variety keeps them engaged every single day!</blockquote>
+                    <div class="testi-author">
+                        <div class="testi-avatar" style="--ac:#FF6B6B">A</div>
+                        <div>
+                            <strong>Anjali R.</strong>
+                            <span>Parent of 7-year-old</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-slide">
+                <div class="testi-card">
+                    <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <blockquote>One hour a day is perfect — no screen fatigue. And the confidence my son has built is remarkable.</blockquote>
+                    <div class="testi-author">
+                        <div class="testi-avatar" style="--ac:#26DE81">R</div>
+                        <div>
+                            <strong>Rajesh M.</strong>
+                            <span>Parent of 10-year-old</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-slide">
+                <div class="testi-card">
+                    <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <blockquote>The teachers genuinely care. My shy little one was participating by day three — I was amazed.</blockquote>
+                    <div class="testi-author">
+                        <div class="testi-avatar" style="--ac:#A78BFA">P</div>
+                        <div>
+                            <strong>Priya S.</strong>
+                            <span>Parent of 5-year-old</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="testi-nav">
+            <button class="testi-dot active" data-slide="0"></button>
+            <button class="testi-dot" data-slide="1"></button>
+            <button class="testi-dot" data-slide="2"></button>
+        </div>
+    </div>
+</section>
+
+<!-- ===== ENROLL ===== -->
+<section class="section section-enroll" id="enroll">
+    <div class="container">
+        <div class="enroll-wrapper">
+            <div class="enroll-info reveal">
+                <span class="section-tag">Join</span>
+                <h2>Reserve Your Spot</h2>
+                <p>Spaces fill up fast every summer. Sign up now and we'll reach out to confirm — no payment needed today.</p>
+                <div class="enroll-perks">
+                    <div class="perk"><span>&#9989;</span> 20 interactive sessions</div>
+                    <div class="perk"><span>&#9989;</span> Personalised certificates</div>
+                    <div class="perk"><span>&#9989;</span> Small batch sizes</div>
+                    <div class="perk"><span>&#9989;</span> Flexible scheduling</div>
+                </div>
+                <div class="enroll-urgency">
+                    <div class="urgency-pulse"></div>
+                    <span>Only <strong>18 spots</strong> remaining</span>
+                </div>
+            </div>
+            <div class="enroll-form-card reveal">
+                <form id="enrollForm">
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="childName">Child's Name</label>
+                            <input type="text" id="childName" required placeholder="e.g. Aarav">
+                        </div>
+                        <div class="form-field">
+                            <label for="childAge">Age</label>
+                            <select id="childAge" required>
+                                <option value="">Age</option>
+                                <option>5</option><option>6</option><option>7</option><option>8</option>
+                                <option>9</option><option>10</option><option>11</option><option>12</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-field">
+                        <label for="parentName">Parent's Name</label>
+                        <input type="text" id="parentName" required placeholder="e.g. Meena">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" required placeholder="you@example.com">
+                        </div>
+                        <div class="form-field">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" required placeholder="+91 98765 43210">
+                        </div>
+                    </div>
+                    <label class="field-label">Choose a Batch</label>
+                    <div class="batch-pick">
+                        <label class="batch-choice">
+                            <input type="radio" name="batch" value="weekday" required>
+                            <div class="batch-choice-box">
+                                <span>&#128218;</span>
+                                <strong>Weekday</strong>
+                                <small>Mon–Fri, 1 hr/day</small>
+                            </div>
+                        </label>
+                        <label class="batch-choice">
+                            <input type="radio" name="batch" value="weekend">
+                            <div class="batch-choice-box">
+                                <span>&#127752;</span>
+                                <strong>Weekend</strong>
+                                <small>Sat–Sun, 2 hrs/day</small>
+                            </div>
+                        </label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full btn-glow">
+                        &#10024; Enroll My Child Now
+                    </button>
+                    <p class="form-hint">No payment required — we'll confirm your spot!</p>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Success Modal -->
+<div class="modal" id="modal-success">
+    <div class="modal-content modal-success">
+        <button class="modal-close" onclick="closeGame('success')">&times;</button>
+        <div class="success-anim">
+            <div class="success-ring"></div>
+            <span class="success-check">&#10003;</span>
+        </div>
+        <h3>You're In!</h3>
+        <p id="successMsg">We can't wait to welcome your child to SmartCamp!</p>
+    </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+    <div class="footer-wave">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+            <path d="M0,60 C360,120 1080,0 1440,60 L1440,120 L0,120 Z" fill="currentColor"/>
+        </svg>
+    </div>
+    <div class="container footer-grid">
+        <div class="footer-brand">
+            <div class="logo"><img src="logo.svg" alt="SmartCamp" class="logo-img"> SmartCamp</div>
+            <p>Making summer unforgettable with creativity, curiosity and a whole lot of fun.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#activities">Activities</a></li>
+                <li><a href="#schedule">Schedule</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#enroll">Enroll</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Get in Touch</h4>
+            <ul>
+                <li>hello@smartcamp.in</li>
+                <li>+91 98765 43210</li>
+                <li>Instagram</li>
+                <li>WhatsApp</li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 SmartCamp. Made with &#10084;&#65039; for curious kids everywhere.</p>
+    </div>
+</footer>
+
+<!-- Confetti -->
+<canvas id="confettiCanvas"></canvas>
+
+<!-- ===== CHATBOT ===== -->
+<button class="chat-fab" id="chatFab" aria-label="Chat with Sparky">
+    <span>💬</span>
+    <span class="chat-badge">1</span>
+</button>
+
+<div class="chat-win" id="chatWin">
+    <div class="chat-header">
+        <div class="chat-av">⚡</div>
+        <div class="chat-hinfo">
+            <h4>Sparky</h4>
+            <span><span class="chat-online"></span> Online</span>
+        </div>
+        <button class="chat-x" id="chatClose">&times;</button>
+    </div>
+    <div class="chat-body" id="chatBody"></div>
+    <div class="chat-input-bar">
+        <input type="text" class="chat-inp" id="chatInp" placeholder="Type a message..." autocomplete="off">
+        <button class="chat-send" id="chatSend">➤</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+<script src="speech-analyzer.js"></script>
+<script src="games.js"></script>
+<script src="effects.js"></script>
+<script src="chatbot.js"></script>
+<script>
+  // Register Service Worker
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('sw.js', { scope: '/main/' })
+        .then(reg => console.log('SW registered:', reg.scope))
+        .catch(err => console.warn('SW registration failed:', err));
+    });
+  }
+</script>
+</body>
+</html>
